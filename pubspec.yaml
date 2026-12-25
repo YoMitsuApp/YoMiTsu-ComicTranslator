@@ -1,0 +1,13 @@
+name: yomitsu_comic_translator
+description: "Unified Comic Translation SDK & bridge referencing koharu-rs/koharu and meangrinch/MangaTranslator."
+version: 1.0.0
+homepage: https://github.com/YoMitsuApp/YoMiTsu-ComicTranslator
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  http: ^1.2.0
+
+dev_dependencies:
+  test: ^1.25.0
