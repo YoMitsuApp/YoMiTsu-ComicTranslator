@@ -1,29 +1,32 @@
-# YoMiTsu-ComicTranslator
+<div align="center">
+  <img src="https://raw.githubusercontent.com/YoMitsuApp/.github/main/assets/yomitsu_logo.png" width="96" height="96" alt="YoMiTsu Logo" />
+  <h1>YoMiTsu-ComicTranslator</h1>
+  <p>Unified comic speech-bubble translation SDK &amp; local GPU/ONNX bridge for the <b>YoMitsuApp</b> ecosystem.</p>
+  <p>
+    <a href="https://oneshadowak.github.io"><img src="https://img.shields.io/badge/WEBSITE-oneshadowak.github.io-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+    <a href="https://github.com/sponsors/OneShadowAK"><img src="https://img.shields.io/badge/SPONSOR-OneShadowAK-EC4899?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor" /></a>
+    <a href="https://github.com/YoMitsuApp/YoMiTsu"><img src="https://img.shields.io/badge/APP_REPO-YoMiTsu-7C3AED?style=for-the-badge&logo=kotlin&logoColor=white" alt="YoMiTsu Repo" /></a>
+    <a href="https://github.com/YoMitsuApp/YoMiTsu/releases"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/YoMitsuApp/.github/main/stats/live-installs.json&style=for-the-badge" alt="Live Device Installs" /></a>
+    <a href="https://t.me/+QL-ESawMITQ0M2I1"><img src="https://img.shields.io/badge/TELEGRAM-COMMUNITY-2AABEE?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  </p>
+</div>
 
-Unified Comic Translation SDK & optional companion bridge for **YoMiTsu** (`YoMitsuApp/YoMiTsu`), referencing the architectures of:
-- [`koharu-rs/koharu`](https://github.com/koharu-rs/koharu) (Rust ML manga translation pipeline)
-- [`meangrinch/MangaTranslator`](https://github.com/meangrinch/MangaTranslator) (speech-bubble + outside-bubble text detection, inpainting, and typesetting)
+---
 
-## Features
-- Unified `ComicTranslationEngine` supporting:
-  1. **Koharu-compatible REST endpoints** (`/api/v1/translate`, `/api/v1/health`)
-  2. **MangaTranslator-compatible REST endpoints** (`/translate/json`)
-  3. **Free keyless fallback** translation for pre-extracted OCR / alt text blocks
-- Normalized `ComicTextBlock` overlay coordinates (`0.0–1.0`) for vertical/horizontal bubbles and OSB/SFX regions.
-- Optional FastAPI bridge scaffold (`bridge_server/server.py`) for local GPU/ONNX hosts.
+## About
 
-## Usage
-```dart
-final engine = ComicTranslationEngine(
-  koharuBaseUrl: 'http://127.0.0.1:8765',
-);
-final result = await engine.translatePage(
-  const ComicTranslationRequest(
-    imageUrl: 'https://example.com/chapter-1/01.jpg',
-    targetLanguage: 'en',
-  ),
-);
-```
+Provides a unified `ComicTranslationEngine` supporting Koharu-compatible and MangaTranslator-compatible REST endpoints, keyless OCR fallback translation, normalized overlay coordinates (`0.0–1.0`), and an optional FastAPI local bridge server.
 
-## License
-MIT
+<p>
+  <a href="https://github.com/topics/manga-reader"><img src="https://img.shields.io/badge/manga--reader-2563EB?style=for-the-badge" alt="manga-reader" /></a>
+  <a href="https://github.com/topics/ocr"><img src="https://img.shields.io/badge/ocr-2563EB?style=for-the-badge" alt="ocr" /></a>
+  <a href="https://github.com/topics/yomitsu"><img src="https://img.shields.io/badge/yomitsu-2563EB?style=for-the-badge" alt="yomitsu" /></a>
+</p>
+
+## Credits &amp; License
+
+<p>
+  <a href="https://github.com/koharu-rs/koharu"><img src="https://img.shields.io/badge/INSPIRED_BY-koharu--rs%2Fkoharu-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="koharu" /></a>
+  <a href="https://github.com/meangrinch/MangaTranslator"><img src="https://img.shields.io/badge/INSPIRED_BY-MangaTranslator-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="MangaTranslator" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-10B981?style=for-the-badge" alt="MIT License" /></a>
+</p>
